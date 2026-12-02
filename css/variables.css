@@ -1,0 +1,9 @@
+/* Paleta da Dra. Pamella: grafite e dourado do cartão de visita */
+:root {
+  --brand: #6a6250; --brand-strong: #4a463d; --brand-deep: #36332c; --gold: #e3c07a; --accent: #b8975a; --wine: #2a2722; --wine-deep: #1d1b17;
+  --bg-1: #fbfaf7; --bg-2: #f3f0e9; --bg-3: #e8e2d5; --bg-4: #4a463d; --bg-5: #403c34; --bg-6: #36332c; --bg-7: #28251f;
+  --text: #2a2824; --text-muted: #57534a; --text-on-dark: #fbf8f6; --text-on-dark-muted: #e6e1d6; --line: #e7e2d8;
+  --font-title: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}
